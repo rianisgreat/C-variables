@@ -2,6 +2,9 @@
 using namespace std;
 int main()
 {
+    string name;
+    cout << "What is your name" << endl;
+    cin >> name;
     int age;
     cout << "What is your age" << endl;
     cin >> age;
@@ -20,7 +23,7 @@ int main()
     if ( age2 = true){
         cout << "Your old enough to drive" << endl;    
     }
-    cout << "Your " << age << " years old and have " << bankbalance <<
+    cout << "Your name is " << name  << " and your age is " << age << " years old and have " << bankbalance <<
     " in you bank account. Your are  " << height << " in meter" <<
     " and have a " << grade << "in school" << endl;
 }
